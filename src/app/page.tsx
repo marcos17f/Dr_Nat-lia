@@ -159,6 +159,7 @@ export default function Home() {
     <b className="logo">Natália <em>Gregório</em></b>
     <nav><a href="#procedimentos">Procedimentos</a><a href="#resultados">Resultados</a><a href="#doutora">A doutora</a><a href="#duvidas">Dúvidas</a><a href="https://www.instagram.com/natalia_gregorio1" target="_blank" rel="noopener">Instagram</a></nav>
     <small>© 2026 Dra. Natália Gregório. Resultados variam de pessoa para pessoa. Procedimentos realizados mediante avaliação individual.</small>
+    <small style={{ opacity: 0.6 }}>Desenvolvido por <b>MarcosLab</b></small>
   </div>
 </footer>
       <Effects />
